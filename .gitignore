@@ -1,0 +1,9 @@
+jobs/
+__pycache__/
+.venv/
+.buildenv/
+build/
+dist/
+*.spec
+RingtoneStudio-Portable.zip
+ringtone-studio.log
